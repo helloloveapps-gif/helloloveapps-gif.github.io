@@ -72,6 +72,23 @@
 <p>“Premium” is an auto-renewing subscription (1, 6 or 12 months). “Remove ads”, a one-time purchase sold earlier, is no longer sold but keeps working for people who bought it. Payments are handled by Google Play. We do not receive your card or payment details.</p>
 <p>The app only checks with Google Play, on your phone, whether your subscription or purchase is still valid. That result is not sent to our servers.</p>
 <p>You cancel a subscription and request refunds in Google Play.</p>
+<h2>Trial codes</h2>
+<p>We may hand out trial codes (for example on social media) that turn on Premium for a number of days. This is optional and only applies if you enter a code in Settings › “Enter code”. A trial does not renew and never charges you; when it ends, ads come back.</p>
+<ul>
+<li>When you enter a trial code, and when the app starts or you return to it while you have (or had) a trial, the app sends to our server the app name, the code (only when entering one) and a <b>person key</b>, over an encrypted connection.</li>
+<li>The person key is made on your phone from the Android ID that Android gives this app, mixed with a fixed value of ours and turned into a one-way hash (SHA-256). The Android ID itself is never sent, and the key cannot be turned back into it. It stays the same if you uninstall and reinstall the app, which is how we make sure each person can use a code only once and how your remaining trial days are restored after reinstalling. It is not an advertising ID and is not shared with anyone.</li>
+<li>Our server keeps, for each use: the code, the person key, when it was used, the days added and when the trial ends. The trial end date is decided by our server’s clock. We do not store names, email addresses or phone numbers.</li>
+<li>If you already have a paid subscription, the app does not use the code.</li>
+</ul>
+
+<h2>Tester code</h2>
+<p>We may give some people a tester code (DT-XXXX-XXXX) that turns on Premium for free. This is optional and only applies if you enter a code in Settings › “Enter code”. One phone can hold one tester code.</p>
+<ul>
+<li>When you enter a code, and each time the app starts while a code is saved, the app sends to our server the app name, the code and the app’s random install number (the same random number used for usage statistics, not an advertising or device ID), over an encrypted connection.</li>
+<li>Our server keeps, for each code: the code, a short note on where it was handed out (for example “café recruitment no. 3”), whether it is on, the install number it is linked to, the dates it was created, first used and last checked, and how many times it was moved to another phone (up to 3 times a year). We do not store names, email addresses or phone numbers.</li>
+<li>If we turn a code off, or it is moved to another phone (only after you confirm on the new phone), Premium from that code ends the next time the app starts or you return to it. Without an internet connection the app keeps it for up to 30 days after the last check.</li>
+<li><b>Tester feedback</b> (shown only when a tester code is saved): only if you tap “Send”, the app sends your text (up to 500 characters), your tester code, the app language and version, marked as tester feedback, the same way as the survey above, so we can group feedback by code. It does not include your documents, name or contact details.</li>
+</ul>
 
 <h2>Signature and notes on PDFs (Premium)</h2>
 <p>A signature you draw is kept only in the app's storage on your phone. It is not included in backup and is not sent anywhere.</p>
@@ -141,6 +158,23 @@
 <p>「프리미엄」은 1개월·6개월·12개월 중 고르는 자동 갱신 구독입니다. 예전에 팔던 한 번 사는 「광고 제거」는 더 팔지 않지만, 산 분께는 그대로 됩니다. 결제는 Google Play 가 처리하며, 저희는 카드나 결제 정보를 받지 않습니다.</p>
 <p>앱은 구독이나 구매가 살아 있는지만 Google Play 에서 이 폰 안으로 확인합니다. 그 결과를 저희 서버로 보내지 않습니다.</p>
 <p>구독 해지와 환불은 Google Play 에서 합니다.</p>
+<h2>체험 코드</h2>
+<p>저희가 SNS 등에서 정해진 날수만큼 프리미엄을 여는 체험 코드를 드릴 수 있습니다. 설정 › 「코드 입력」에 직접 넣었을 때만 해당합니다. 체험은 저절로 이어지거나 결제되지 않으며, 끝나면 광고가 다시 나옵니다.</p>
+<ul>
+<li>체험 코드를 넣을 때와, 체험 중이거나 체험을 쓴 적이 있는 동안 앱을 켜거나 앱으로 돌아올 때 앱 이름 · 코드(넣을 때만) · <b>사람 키</b>를 암호화된 연결로 저희 서버에 보냅니다.</li>
+<li>사람 키는 안드로이드가 이 앱에 주는 Android ID 에 저희 고정 값을 섞어 되돌릴 수 없게(SHA-256) 바꾼 값으로, 폰 안에서 만듭니다. Android ID 자체는 보내지 않고, 사람 키로 되돌려 알아낼 수도 없습니다. 앱을 지우고 다시 깔아도 같아서, 코드를 한 사람에 한 번만 쓰게 하고 다시 깔았을 때 남은 체험을 되찾는 데 씁니다. 광고 ID 가 아니며 누구와도 나누지 않습니다.</li>
+<li>서버는 쓸 때마다 코드 · 사람 키 · 쓴 때 · 더한 날수 · 체험이 끝나는 때를 적습니다. 끝나는 날은 저희 서버 시각으로 정합니다. 이름 · 메일 · 전화번호는 적지 않습니다.</li>
+<li>이미 유료 구독 중이면 코드를 쓰지 않습니다.</li>
+</ul>
+
+<h2>테스터 코드</h2>
+<p>저희가 일부 분께 프리미엄을 무료로 여는 테스터 코드(DT-XXXX-XXXX)를 드릴 수 있습니다. 설정 › 「코드 입력」에 직접 넣었을 때만 해당합니다. 한 폰에는 테스터 코드 하나만 둘 수 있습니다.</p>
+<ul>
+<li>코드를 넣을 때와, 코드가 저장된 동안 앱을 켤 때마다 앱 이름 · 코드 · 앱의 무작위 설치 번호(사용 통계에 쓰는 것과 같은 무작위 번호이며 광고 ID · 기기 ID 가 아닙니다)를 암호화된 연결로 저희 서버에 보냅니다.</li>
+<li>서버는 코드마다 코드 · 어디서 드렸는지 짧은 메모(예: 「카페 모집 3번」) · 켜짐 여부 · 묶인 설치 번호 · 만든 날 · 처음 쓴 날 · 마지막 확인한 날 · 다른 폰으로 옮긴 횟수(1년에 3번까지)를 적습니다. 이름 · 메일 · 전화번호는 적지 않습니다.</li>
+<li>저희가 코드를 끄거나, 코드가 다른 폰으로 옮겨지면(새 폰에서 직접 확인했을 때만) 다음에 앱을 켜거나 앱으로 돌아올 때 그 코드의 프리미엄이 풀립니다. 인터넷이 없으면 마지막 확인 뒤 30일까지는 그대로 둡니다.</li>
+<li><b>테스터 의견</b>(테스터 코드가 저장돼 있을 때만 보임): 직접 「보내기」를 누를 때만 적은 글(500자까지) · 테스터 코드 · 앱 언어 · 버전을 테스터 의견 표시와 함께 위 설문과 같은 방법으로 보냅니다(코드별로 묶어 보려고). 문서 · 이름 · 연락처는 넣지 않습니다.</li>
+</ul>
 
 <h2>PDF 서명 · 메모(프리미엄)</h2>
 <p>직접 그린 서명은 이 폰의 앱 저장소에만 둡니다. 백업에 들어가지 않고, 밖으로 보내지 않습니다.</p>

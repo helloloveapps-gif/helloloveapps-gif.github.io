@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Privacy Policy — All-in-One Doc Viewer</title>
+<title>Privacy Policy — OpenDoki</title>
 <style>
   :root { color-scheme: light dark; --bg: #ffffff; --fg: #13202c; --link: #0b6bcb; }
   @media (prefers-color-scheme: dark) { :root { --bg: #0f1419; --fg: #eef2f6; --link: #6cb8ff; } }
@@ -18,26 +18,44 @@
 <nav><a href="#en">English</a><a href="#ko">한국어</a></nav>
 
 <section id="en">
-<h1>Privacy Policy — All-in-One Doc Viewer</h1>
-<p>Last updated: December 2, 2026 · Developer: LOVEAPPS</p>
+<h1>Privacy Policy — OpenDoki</h1>
+<p>Last updated: December 10, 2026 · Developer: LOVEAPPS</p>
 
 <h2>What the app does</h2>
-<p>All-in-One Doc Viewer opens documents on your phone: PDF, Word, Excel, PowerPoint, Korean HWP, DXF drawings, Apple Pages / Numbers / Keynote, OFD, e-books, text, images and ZIP archives. It has no sign-up and no login, and it does not use your contacts, location, camera or microphone.</p>
+<p>OpenDoki opens documents on your phone: PDF, Word, Excel, PowerPoint, Korean HWP, DXF drawings, Apple Pages / Numbers / Keynote, OFD, e-books, text, images and ZIP archives. It has no sign-up and no login, and it does not use your contacts, location, camera or microphone. It asks for storage access only for finding files on your phone, and only when you choose it (see below).</p>
 
 <h2>Your documents stay on your phone</h2>
 <p>Files are read and displayed <b>on the device only</b>. The app does not upload your documents, their contents or their file names to our servers or to anyone else. Finding text, saving as PDF and looking inside a ZIP all happen on the phone.</p>
 <ul>
   <li><b>Recent files</b>: the list (file name, type, size and time opened) is stored only on your phone. For some files the app keeps a copy inside its own storage so that the file can be opened again from the list. Remove an item from the list in the app, or everything is removed when you uninstall the app or clear its data.</li>
+  <li><b>My files</b>: PDFs you make by saving selected pages or merging files are kept in the app’s own storage on your phone (with a small preview picture, except for password-protected ones). They leave the phone only when you tap “Share” or “Save to device”. Delete them in the app, or everything is removed when you uninstall the app or clear its data.</li>
   <li><b>Share and save</b>: when you tap “Share” or “Save”, the app opens your phone’s share or save screen. You choose where the file goes.</li>
   <li><b>Extra drawing fonts</b>: when you first open a drawing with Chinese or Japanese text, the app may download a font pack through Google Play. This request does not contain your document.</li>
 </ul>
 
+<h2>Finding files on your phone (all-files access)</h2>
+<p>In “Open file” you can find documents anywhere on your phone by typing part of a file name. For this the app needs “All files access” (Android 11 and later) or permission to read storage (Android 10 and earlier). The app asks only when you open this screen, and you can say “Later”; without it, search covers only your recent files and My files.</p>
+<ul>
+  <li>The app reads the phone’s own file list (Android MediaStore) and keeps a list of document names, folders, dates and sizes in a database <b>inside the app on your phone</b>. Photos and hidden or app-private folders are not included. File contents are not read for this list.</li>
+  <li>The list, what you type and the results are <b>never sent off the phone</b>. Usage statistics only count that search was used.</li>
+  <li>The app only opens files. It does not delete, move or change files on your phone.</li>
+  <li>If you turn off “All files access” in system settings, the app deletes the list. It is also removed when you uninstall the app or clear its data.</li>
+</ul>
+
+<h2>Document passwords</h2>
+<p>When you open a password-protected PDF, the password you type is kept <b>only in the phone’s memory</b> while that document is open, so that you can save pages or merge it without typing it again. It is not written to storage, logs or backup, and it is not sent anywhere. It is forgotten when you close the document or the app.</p>
+<p>When you save a PDF with a password, the password is used only to lock that file on your phone and is not kept. If you forget it, we cannot recover it.</p>
+
 <h2>Data we collect</h2>
-<p>We do not ask for, collect or store personal information on our servers, and the app does not send us usage statistics.</p>
-<p><b>Purchase feedback</b> (menu › “Purchase info”): only if you tap “Send”, the app sends to our server the app name, app version, app language, the reasons you picked and the text you wrote (up to 500 characters), over an encrypted connection. The server records the date it was received. It does not include your documents, file names, name, email, device ID or advertising ID, so we cannot link it to you. We use it only to improve the app. If you skip, nothing is sent.</p>
+<p>We do not ask for, collect or store personal information on our servers.</p>
+<p><b>Anonymous usage statistics</b>: the app sends our server a random ID created by the app (not your advertising ID or account), a random session number, when the app is opened or goes to the background and the time of each event, which screen is shown (home or document), app version, app language, country setting (from the phone’s region setting, not your location), the type of file opened (its extension only, such as pdf), how many times features are used (for example translation, text reading, saving pages, merging files, file search, saving with a password), which LoveApps app you tap in “More apps from LoveApps” (its store package name, such as com.loveapps.…), and whether you subscribe. File names, paths, what you type in search, passwords, translated or read text and document contents are never sent. Test and development builds send nothing. You can turn this off in Settings › “Send usage statistics”; when you do, the app sends nothing and deletes statistics it has not sent yet.</p>
+<p><b>Cancellation and refund survey</b> (Settings or the Premium screen › “Purchase info”): before you cancel or ask for a refund in Google Play, the app may ask “What was the problem?”. Only if you tap “Send”, the app sends to our server the app name, app version, app language, the reasons you picked and the text you wrote (up to 500 characters), over an encrypted connection. The server records the date it was received. It does not include your documents, file names, name, email, device ID or advertising ID, so we cannot link it to you. We use it only to improve the app. If you skip, nothing is sent, and cancelling works the same either way.</p>
 
 <h2>Reading text in photos and scans (Premium)</h2>
 <p>Text reading runs on your phone with Google ML Kit. Your pictures and the text that was read are not sent anywhere. ML Kit may send usage metrics to Google to measure how the feature performs, such as device information, app information, an installation identifier, processing time and error codes. The reading model is downloaded by Google Play services the first time you use the feature. See <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a>.</p>
+
+<h2>Translation (Premium)</h2>
+<p>Translation runs on your phone with Google ML Kit, one page at a time; your document is not sent anywhere for translation. The translation library may write the original and translated text to your phone's system log. Other apps cannot read it, but it can be seen by someone who connects the phone to a computer for debugging, or in a bug report you choose to share. Language data is downloaded from Google once per language, and ML Kit may send usage metrics and fetch settings from Google.</p>
 
 <h2>Phone backup</h2>
 <p>The only thing the app includes in Android backup (Google backup) and device-to-device transfer is <b>the date the app was first used</b> on your phone. It is used to keep the ad schedule the same after a reinstall. Your recent files list, file copies, settings and purchase state are not backed up by the app.</p>
@@ -69,26 +87,44 @@
 <hr />
 
 <section id="ko" lang="ko">
-<h1>개인정보처리방침 — 올인원 문서 뷰어(All-in-One Doc Viewer)</h1>
-<p>최종 수정: 2026년 12월 2일 · 개발자: 러브앱스(LOVEAPPS)</p>
+<h1>개인정보처리방침 — OpenDoki</h1>
+<p>최종 수정: 2026년 12월 10일 · 개발자: 러브앱스(LOVEAPPS)</p>
 
 <h2>앱이 하는 일</h2>
-<p>올인원 문서 뷰어는 폰에서 문서를 여는 앱입니다. PDF · 워드 · 엑셀 · 파워포인트 · 한글 HWP · DXF 도면 · 애플 Pages / Numbers / Keynote · OFD · 전자책 · 글 · 그림 · ZIP 압축 파일을 엽니다. 가입도 로그인도 없고, 연락처 · 위치 · 카메라 · 마이크를 쓰지 않습니다.</p>
+<p>OpenDoki는 폰에서 문서를 여는 앱입니다. PDF · 워드 · 엑셀 · 파워포인트 · 한글 HWP · DXF 도면 · 애플 Pages / Numbers / Keynote · OFD · 전자책 · 글 · 그림 · ZIP 압축 파일을 엽니다. 가입도 로그인도 없고, 연락처 · 위치 · 카메라 · 마이크를 쓰지 않습니다. 저장소 접근은 「폰 안 파일 찾기」에만, 직접 고르실 때만 요청합니다(아래 참고).</p>
 
 <h2>문서는 폰 밖으로 나가지 않습니다</h2>
 <p>파일은 <b>폰 안에서만</b> 읽고 보여 줍니다. 문서와 그 내용, 파일 이름을 저희 서버나 다른 곳으로 보내지 않습니다. 낱말 찾기, PDF 로 저장, ZIP 안 보기도 모두 폰 안에서 합니다.</p>
 <ul>
   <li><b>최근 연 파일</b>: 목록(파일 이름 · 형식 · 크기 · 연 시각)은 폰에만 저장됩니다. 일부 파일은 목록에서 다시 열 수 있게 앱 저장소 안에 사본을 둡니다. 앱에서 목록의 항목을 지우거나, 앱을 지우거나 앱 데이터를 지우면 함께 지워집니다.</li>
+  <li><b>내 파일</b>: 쪽을 골라 저장하거나 파일을 합쳐 만든 PDF 는 이 폰의 앱 저장소에 둡니다(작은 미리보기 그림 포함, 암호를 건 파일은 그림 없음). 「공유」나 「기기에 저장」을 누를 때만 폰 밖으로 나갑니다. 앱에서 지우거나, 앱을 지우거나 앱 데이터를 지우면 함께 지워집니다.</li>
   <li><b>공유 · 저장</b>: 「공유」나 「저장」을 누르면 폰의 공유 · 저장 화면을 엽니다. 보낼 곳은 직접 고릅니다.</li>
   <li><b>도면 글꼴 받기</b>: 중국어 · 일본어 글자가 든 도면을 처음 열 때 Google Play 를 통해 글꼴 묶음을 받을 수 있습니다. 이 요청에 문서는 들어가지 않습니다.</li>
 </ul>
 
+<h2>폰 안 파일 찾기(모든 파일 접근)</h2>
+<p>「파일 열기」에서 파일 이름 일부를 치면 폰 곳곳의 문서를 찾을 수 있습니다. 이를 위해 「모든 파일 접근」(안드로이드 11 이상) 또는 저장소 읽기 권한(안드로이드 10 이하)이 필요합니다. 이 화면을 처음 열 때만 묻고, 「나중에」를 고르실 수 있습니다. 허용하지 않으면 최근 연 파일과 내 파일 안에서만 찾습니다.</p>
+<ul>
+  <li>앱은 폰이 이미 가진 파일 목록(안드로이드 MediaStore)을 읽어, 문서의 이름 · 폴더 · 날짜 · 크기 목록을 <b>폰 안의 앱 데이터베이스</b>에 둡니다. 사진과 숨은 폴더 · 다른 앱 전용 폴더는 넣지 않습니다. 이 목록을 만들려고 파일 내용을 읽지는 않습니다.</li>
+  <li>이 목록 · 친 글 · 찾은 결과는 <b>폰 밖으로 보내지 않습니다</b>. 사용 통계에는 찾기를 쓴 횟수만 셉니다.</li>
+  <li>앱은 파일을 열기만 합니다. 폰의 파일을 지우거나 옮기거나 고치지 않습니다.</li>
+  <li>시스템 설정에서 「모든 파일 접근」을 끄면 앱이 목록을 지웁니다. 앱을 지우거나 앱 데이터를 지워도 함께 지워집니다.</li>
+</ul>
+
+<h2>문서 암호</h2>
+<p>암호가 걸린 PDF 를 열 때 넣은 암호는 그 문서가 열려 있는 동안 <b>폰 메모리에만</b> 두어, 쪽 저장이나 합치기 때 다시 묻지 않게 합니다. 저장소 · 로그 · 백업에 적지 않고 어디로도 보내지 않습니다. 문서를 닫거나 앱을 끄면 잊습니다.</p>
+<p>PDF 를 암호를 걸어 저장할 때 그 암호는 이 폰에서 파일을 잠그는 데만 쓰고 남기지 않습니다. 잊으시면 저희도 찾아 드릴 수 없습니다.</p>
+
 <h2>수집하는 정보</h2>
-<p>개인정보를 요구하거나 저희 서버에 모으거나 저장하지 않으며, 사용 통계도 보내지 않습니다.</p>
-<p><b>구매 안내 의견</b>(메뉴 › 「구매 안내」): 직접 「보내기」를 누를 때만, 앱 이름 · 앱 버전 · 앱 언어 · 고른 이유 · 적은 글(500자까지)을 암호화된 연결로 저희 서버에 보냅니다. 서버는 받은 날짜를 함께 적습니다. 문서 · 파일 이름 · 이름 · 메일 · 기기 ID · 광고 ID 는 넣지 않아 누가 보냈는지 알 수 없고, 앱을 고치는 데만 씁니다. 건너뛰면 아무것도 보내지 않습니다.</p>
+<p>개인정보를 요구하거나 저희 서버에 모으거나 저장하지 않습니다.</p>
+<p><b>익명 사용 통계</b>: 앱이 만든 무작위 번호(광고 ID · 계정 아님), 무작위 세션 번호, 앱을 연 때 · 뒤로 간 때와 각 기록의 시각, 보이는 화면(첫 화면 · 문서 화면), 앱 버전 · 앱 언어 · 나라 설정(폰의 지역 설정 — 위치 아님), 연 파일의 형식(pdf 같은 확장자만), 기능을 쓴 횟수(번역 · 글 읽기 · 쪽 저장 · 파일 합치기 · 파일 찾기 · 암호 걸어 저장 같은 것), 「LoveApps 다른 앱」에서 누른 앱(com.loveapps.… 같은 스토어 패키지 이름), 구독 여부를 저희 서버로 보냅니다. 파일 이름 · 경로 · 찾기에 친 글 · 암호 · 번역하거나 읽은 글 · 문서 내용은 보내지 않습니다. 시험판 · 개발판은 아무것도 보내지 않습니다. 설정 › 「사용 통계 보내기」에서 끌 수 있고, 끄면 아무것도 보내지 않으며 아직 안 보낸 통계도 지웁니다.</p>
+<p><b>해지 · 환불 설문</b>(설정 또는 프리미엄 화면 › 「구매 안내」): Google Play 에서 구독을 해지하거나 환불을 요청하기 전에 「무엇이 문제였나요?」를 물을 수 있습니다. 직접 「보내기」를 누를 때만, 앱 이름 · 앱 버전 · 앱 언어 · 고른 이유 · 적은 글(500자까지)을 암호화된 연결로 저희 서버에 보냅니다. 서버는 받은 날짜를 함께 적습니다. 문서 · 파일 이름 · 이름 · 메일 · 기기 ID · 광고 ID 는 넣지 않아 누가 보냈는지 알 수 없고, 앱을 고치는 데만 씁니다. 건너뛰면 아무것도 보내지 않고, 보내든 안 보내든 해지는 똑같이 됩니다.</p>
 
 <h2>사진 · 스캔 글 읽기(프리미엄)</h2>
 <p>글 읽기는 Google ML Kit 을 써서 이 폰 안에서 처리합니다. 사진과 읽은 글은 밖으로 보내지 않습니다. 다만 ML Kit 이 기능 성능을 재려고 기기 정보 · 앱 정보 · 설치 식별자 · 처리 시간 · 오류 코드 같은 사용 지표를 Google 로 보낼 수 있습니다. 글 읽기 모델은 이 기능을 처음 쓸 때 Google Play 서비스가 내려받습니다. <a href="https://developers.google.com/ml-kit/terms">ML Kit 약관</a>을 참고해 주세요.</p>
+
+<h2>번역(프리미엄)</h2>
+<p>번역은 Google ML Kit 으로 이 폰 안에서 한 쪽씩 처리하며, 번역하려고 문서를 밖으로 보내지 않습니다. 번역 라이브러리가 원문과 번역문을 폰의 시스템 로그에 남길 수 있습니다. 다른 앱은 읽을 수 없지만, 폰을 컴퓨터에 연결해 디버깅하거나 직접 보내신 버그 신고에는 보일 수 있습니다. 언어 데이터는 언어마다 한 번 Google 에서 내려받으며, ML Kit 이 사용 지표를 보내고 설정을 받아 올 수 있습니다.</p>
 
 <h2>기기 백업</h2>
 <p>앱이 안드로이드 백업(Google 백업)과 기기 옮기기에 넣는 것은 <b>이 폰에서 앱을 처음 쓴 날짜</b> 하나뿐입니다. 앱을 다시 깔아도 광고가 나오는 일정이 그대로 이어지게 하려는 것입니다. 최근 연 파일 목록 · 사본 · 설정 · 구매 상태는 앱이 백업하지 않습니다.</p>

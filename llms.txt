@@ -6,6 +6,9 @@
 Android document viewer that opens 23 file formats (PDF, HWP, HWPX, DOCX, XLSX, PPTX, Pages, Numbers, Keynote, DXF, OFD, ZIP, EPUB and more). Files are opened on the phone and are not uploaded. View-only; old DOC/PPT and DWG are not supported. Free with ads; Premium subscription adds tools.
 - [Overview and FAQ](https://helloloveapps-gif.github.io/docreader/)
 - [한국어 안내](https://helloloveapps-gif.github.io/docreader/ko.html)
+- [How to open a .pages file on Android](https://helloloveapps-gif.github.io/docreader/open-pages-file-on-android.html)
+- [How to view a DXF drawing on an Android phone](https://helloloveapps-gif.github.io/docreader/view-dxf-on-android.html)
+- [How to find a downloaded file on an Android phone](https://helloloveapps-gif.github.io/docreader/find-a-file-on-android.html)
 - [Google Play](https://play.google.com/store/apps/details?id=com.loveapps.docreader)
 
 ## Other pages

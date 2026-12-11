@@ -1,0 +1,16 @@
+# loveapps
+
+> Small, simple Android apps made by the loveapps team. No sign-up.
+
+## OpenDoki: PDF, HWP Doc Viewer
+Android document viewer that opens 23 file formats (PDF, HWP, HWPX, DOCX, XLSX, PPTX, Pages, Numbers, Keynote, DXF, OFD, ZIP, EPUB and more). Files are opened on the phone and are not uploaded. View-only; old DOC/PPT and DWG are not supported. Free with ads; Premium subscription adds tools.
+- [Overview and FAQ](https://helloloveapps-gif.github.io/docreader/)
+- [한국어 안내](https://helloloveapps-gif.github.io/docreader/ko.html)
+- [Google Play](https://play.google.com/store/apps/details?id=com.loveapps.docreader)
+
+## Other pages
+- [Speaker water eject](https://helloloveapps-gif.github.io/water-eject/)
+- [Dog whistle](https://helloloveapps-gif.github.io/dog-whistle/)
+- [Tone generator](https://helloloveapps-gif.github.io/tone-generator/)
+- [Gin Rummy rules](https://helloloveapps-gif.github.io/gin-rummy-rules/)
+- [Maeul Map (매울지도)](https://helloloveapps-gif.github.io/maeuljido/)

@@ -1,19 +1,84 @@
 # loveapps
 
-> Small, simple Android apps made by the loveapps team. No sign-up.
+> Small, simple Android apps made by the loveapps team. No sign-up needed. Contact: hello.loveapps@gmail.com
 
-## OpenDoki: PDF, HWP Doc Viewer
-Android document viewer that opens 23 file formats (PDF, HWP, HWPX, DOCX, XLSX, PPTX, Pages, Numbers, Keynote, DXF, OFD, ZIP, EPUB and more). Files are opened on the phone and are not uploaded. View-only; old DOC/PPT and DWG are not supported. Free with ads; Premium subscription adds tools.
-- [Overview and FAQ](https://helloloveapps-gif.github.io/docreader/)
-- [한국어 안내](https://helloloveapps-gif.github.io/docreader/ko.html)
+Full list with questions and answers: https://helloloveapps-gif.github.io/apps.html (English), https://helloloveapps-gif.github.io/apps-ko.html (Korean)
+
+## Apps
+
+### OpenDoki: PDF, HWP Doc Viewer
+An Android document viewer that opens 23 file formats, including PDF, HWP, HWPX, Pages, Numbers, Keynote, DXF, OFD, ZIP and EPUB. Files stay on the phone.
+Price: Free with ads; optional Premium subscription.
+- Page: https://helloloveapps-gif.github.io/docreader/
+- Google Play: https://play.google.com/store/apps/details?id=com.loveapps.docreader
+- Q: What app opens HWP files on Android? A: OpenDoki opens HWP and HWPX files and keeps tables and page layout close to the original.
+- Q: What app opens .pages files on Android? A: OpenDoki opens Pages, Numbers and Keynote files in a reading view, without converting them.
+- Q: Can it edit documents? A: No. It is a viewer. Premium notes and signatures are saved as a new PDF.
+- 한국어: HWP · PDF · 아이폰 문서(Pages) · 도면(DXF) 등 23가지 파일을 여는 안드로이드 문서 뷰어. 파일은 폰 밖으로 나가지 않습니다.
+
+### Dog Whistle & Clicker Training
+An Android dog whistle and clicker for reward-based training, with adjustable pitch and a training diary for each dog.
+Price: Free with ads; optional monthly subscription.
+- Page: https://helloloveapps-gif.github.io/dog-whistle/
+- Google Play: https://play.google.com/store/apps/details?id=com.loveapps.soundtools
+- Q: Is there a dog whistle app with a clicker? A: Yes. It has a whistle with adjustable pitch, a clicker, a diary and step-by-step training guides.
+- Q: Will it stop barking? A: No. It is for reward-based training, not a bark stopper. Never use it to scare a dog.
+- Q: How high can the sound go? A: Most phones play little above about 20 kHz. Results vary by dog and phone.
+- 한국어: 보상 훈련용 안드로이드 강아지 호루라기 · 클리커 앱. 음 높이를 바꾸고 강아지마다 훈련 일기를 남깁니다.
+
+### Speaker Cleaner – Water Eject
+An Android app that plays low tones with vibration to help push water drops and dust out of the phone speaker.
+Price: Free with ads; optional one-time support payment.
+- Page: https://helloloveapps-gif.github.io/speakercleaner/
+- Google Play: https://play.google.com/store/apps/details?id=com.loveapps.speakercleaner
+- Q: How do I get water out of my phone speaker? A: Turn the volume up, take the case off, hold the speaker facing down and play the water eject sound until it stops.
+- Q: Can it fix a water damaged phone? A: No. It only helps clear the speaker holes. Water inside the phone needs time to dry or a repair shop.
+- Q: Does it work offline? A: Yes.
+- 한국어: 낮은 소리와 진동으로 폰 스피커에 들어간 물방울과 먼지를 빼내도록 돕는 안드로이드 앱.
+
+### Tone Generator – Hz & Noise
+An Android tone generator: type an exact frequency, run sweeps, test left and right channels, play white, pink or brown noise.
+Price: Free with ads; a one-time purchase removes ads.
+- Page: https://helloloveapps-gif.github.io/tonegenerator/
+- Google Play: https://play.google.com/store/apps/details?id=com.loveapps.tonegenerator
+- Q: What app can play an exact frequency in Hz? A: Tone Generator lets you type any value from 20 Hz up to the highest your phone can play.
+- Q: How do I test my speakers? A: Run a sweep from 20 to 200 Hz and listen for rattles, then check the left and right channels.
+- Q: Is the hearing check a medical test? A: No. It is just for fun.
+- 한국어: 원하는 Hz를 입력해 소리를 내고, 스윕 · 좌우 확인 · 백색/핑크/갈색 소음을 트는 안드로이드 주파수 생성기.
+
+### Site Toolbox: Level, Megaphone
+An Android construction toolbox: bubble level, ruler, distance and height meter, megaphone, sound meter, flashlight and a tile and concrete calculator. Works offline.
+Price: Free with ads; a one-time purchase removes ads.
+- Page: https://helloloveapps-gif.github.io/toolbox/
+- Google Play: https://play.google.com/store/apps/details?id=com.loveapps.toolbox
+- Q: Is there one app with a level, ruler and calculator for job sites? A: Site Toolbox has them in one app, with big buttons you can press with gloves on.
+- Q: Can my phone be used as a megaphone? A: Yes. Talk into the phone and play through a Bluetooth speaker or the phone speaker.
+- Q: Are the measurements exact? A: No. They come from phone sensors and are approximate.
+- 한국어: 수평계 · 자 · 거리/높이 · 확성기 · 소음 측정 · 손전등 · 타일/콘크리트 계산기를 한데 모은 안드로이드 공구 앱. 인터넷 없이 됩니다.
+
+### Gin Rummy Offline: Big Cards
+An offline Gin Rummy card game for Android with big cards, hints and a computer that never sees your cards. No sign-up.
+Price: Free with ads.
+- Page: https://helloloveapps-gif.github.io/gin-rummy-rules/
+- Google Play: https://play.google.com/store/apps/details?id=com.loveapps.ginrummy
+- Q: Is there an offline Gin Rummy game with big cards? A: Yes. It works offline, has large cards and text, and an optional four-color deck.
+- Q: Does the computer cheat? A: No. It never sees your cards, and both hands are shown when a round ends.
+- Q: What rules are used? A: Knock at 10 or less, Gin bonus 25, first to 100 wins. Oklahoma and Straight Gin are included.
+- 한국어: 큰 카드와 힌트가 있고 인터넷 없이 하는 안드로이드 진 러미 카드 게임. 컴퓨터는 내 패를 보지 않습니다.
+
+### Maeul Map (매울지도): Korea Spicy Friends
+A map of spicy restaurants across Korea for Android, with estimated heat levels and a community of spicy food lovers. Korean, English, Japanese and Chinese.
+Price: Free to download.
+- Page: https://helloloveapps-gif.github.io/maeuljido/
+- Google Play: https://play.google.com/store/apps/details?id=com.loveapps.maeuljido
+- Q: How do I find spicy restaurants in Korea? A: Maeul Map shows spicy places on one map with an estimated heat level for each.
+- Q: How is the heat level decided? A: It is an estimate from articles, challenge videos and restaurants' warnings; visitor ratings are added once five or more people rate a place.
+- 한국어: 전국 매운 맛집을 맵기 단계와 함께 보여 주는 안드로이드 지도 앱. 매운맛 좋아하는 사람끼리 먹은 것을 나눕니다.
+
+## Guides
 - [How to open a .pages file on Android](https://helloloveapps-gif.github.io/docreader/open-pages-file-on-android.html)
-- [How to view a DXF drawing on an Android phone](https://helloloveapps-gif.github.io/docreader/view-dxf-on-android.html)
-- [How to find a downloaded file on an Android phone](https://helloloveapps-gif.github.io/docreader/find-a-file-on-android.html)
-- [Google Play](https://play.google.com/store/apps/details?id=com.loveapps.docreader)
-
-## Other pages
-- [Speaker water eject](https://helloloveapps-gif.github.io/water-eject/)
-- [Dog whistle](https://helloloveapps-gif.github.io/dog-whistle/)
-- [Tone generator](https://helloloveapps-gif.github.io/tone-generator/)
+- [How to view a DXF drawing on Android](https://helloloveapps-gif.github.io/docreader/view-dxf-on-android.html)
+- [How to find a downloaded file on Android](https://helloloveapps-gif.github.io/docreader/find-a-file-on-android.html)
+- [Speaker water eject online](https://helloloveapps-gif.github.io/water-eject/)
+- [Online tone generator](https://helloloveapps-gif.github.io/tone-generator/)
 - [Gin Rummy rules](https://helloloveapps-gif.github.io/gin-rummy-rules/)
-- [Maeul Map (매울지도)](https://helloloveapps-gif.github.io/maeuljido/)
